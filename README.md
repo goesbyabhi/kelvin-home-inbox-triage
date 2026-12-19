@@ -14,6 +14,16 @@ This reads `client-inbox.json` and writes `output/results.json` and `output/resu
 python triage.py --input path/to/inbox.json --output-dir path/to/output
 ```
 
+## Review in the browser
+
+Live demo: https://goesbyabhi.github.io/kelvin-home-inbox-triage/
+
+```powershell
+python build_demo.py
+```
+
+Open `web/demo.html` directly to browse and filter the 24 messages, inspect ticket matches, and review drafts. The generated page is self-contained, so it needs no local server and does not send mail.
+
 ## Check
 
 ```powershell
