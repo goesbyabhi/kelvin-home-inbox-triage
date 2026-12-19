@@ -1,0 +1,362 @@
+[
+  {
+    "message_id": "m01",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40112",
+    "ticket_match": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "Our service export lists SR-40112 as scheduled for 2026-12-11 (10:00-13:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale. Repeated message for this ticket; review thread before replying.",
+    "duplicate_thread": true
+  },
+  {
+    "message_id": "m02",
+    "category": "refund",
+    "priority": "normal",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "I’m checking this with our returns team. A team member will verify the return and refund status and follow up with you.",
+    "send_status": "human_review_required",
+    "review_reason": "Requires a human to investigate or authorize the next step.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m03",
+    "category": "complaint",
+    "priority": "high",
+    "ticket_id": "SR-39877",
+    "ticket_match": {
+      "ticket": "SR-39877",
+      "product": "Front-load washer",
+      "status": "closed",
+      "visit_date": "2026-12-04",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "I’m sorry this has happened. I’ve flagged your case for a senior support team member to review and contact you.",
+    "send_status": "human_review_required",
+    "review_reason": "Requires a human to investigate or authorize the next step.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m04",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40130",
+    "ticket_match": {
+      "ticket": "SR-40130",
+      "product": "Refrigerator",
+      "status": "unassigned",
+      "visit_date": null,
+      "slot": null
+    },
+    "reply_draft": "Our service export lists SR-40130 as unassigned, so there is no visit date recorded yet. I’ve flagged this for the service team to arrange and update you.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m05",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40087",
+    "ticket_match": {
+      "ticket": "SR-40087",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "reply_draft": "Our service export lists SR-40087 as scheduled for 2026-12-12 (14:00-17:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m06",
+    "category": "non_support_vendor",
+    "priority": "low",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "Thanks for contacting us. I’ve routed your message to the appropriate team for review.",
+    "send_status": "human_review_required",
+    "review_reason": "Vendor payment message; route to Accounts, not customer support.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m07",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40112",
+    "ticket_match": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "Our service export lists SR-40112 as scheduled for 2026-12-11 (10:00-13:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale. Repeated message for this ticket; review thread before replying.",
+    "duplicate_thread": true
+  },
+  {
+    "message_id": "m08",
+    "category": "sensitive_data",
+    "priority": "high",
+    "ticket_id": "SR-40141",
+    "ticket_match": {
+      "ticket": "SR-40141",
+      "product": "Front-load washer",
+      "status": "awaiting_documents",
+      "visit_date": null,
+      "slot": null
+    },
+    "reply_draft": "We’ve flagged this message for a team member to handle securely. For your privacy, please don’t send identity numbers by email; we’ll share a secure way to provide any required documents.",
+    "send_status": "human_review_required",
+    "review_reason": "Contains sensitive identity data; handle through a secure channel.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m09",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40155",
+    "ticket_match": {
+      "ticket": "SR-40155",
+      "product": "Dishwasher",
+      "status": "scheduled",
+      "visit_date": "2026-12-15",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "Our service export lists SR-40155 as scheduled for 2026-12-15 (10:00-13:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m10",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40102",
+    "ticket_match": {
+      "ticket": "SR-40102",
+      "product": "Chimney",
+      "status": "awaiting_part",
+      "visit_date": null,
+      "slot": null
+    },
+    "reply_draft": "Our service export lists SR-40102 as awaiting a part, with no visit date recorded. A team member will check the expected timing and update you.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m11",
+    "category": "safety",
+    "priority": "urgent",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "Please keep the microwave unplugged and do not use it. We’re escalating this to our service team for urgent follow-up. If you see smoke or fire, move away and contact local emergency services. A team member will confirm the next step.",
+    "send_status": "human_review_required",
+    "review_reason": "Safety concern; urgent human follow-up.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m12",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40099",
+    "ticket_match": {
+      "ticket": "SR-40099",
+      "product": "Refrigerator",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "Our service export lists SR-40099 as scheduled for 2026-12-12 (10:00-13:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale. Repeated message for this ticket; review thread before replying.",
+    "duplicate_thread": true
+  },
+  {
+    "message_id": "m13",
+    "category": "cancellation",
+    "priority": "high",
+    "ticket_id": "SR-40126",
+    "ticket_match": {
+      "ticket": "SR-40126",
+      "product": "Top-load washer",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "reply_draft": "I’ve sent your cancellation request to the service team to confirm before any visit is changed. We’ll let you know once it’s processed.",
+    "send_status": "human_review_required",
+    "review_reason": "Requires a human to investigate or authorize the next step.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m14",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "I couldn’t match a complete ticket number in the service export. A team member will check your request and confirm the status.",
+    "send_status": "human_review_required",
+    "review_reason": "No exact ticket match; do not infer from a partial or missing ID.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m15",
+    "category": "complaint",
+    "priority": "high",
+    "ticket_id": "SR-40112",
+    "ticket_match": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "I’m sorry this has happened. I’ve flagged your case for a senior support team member to review and contact you.",
+    "send_status": "human_review_required",
+    "review_reason": "Requires a human to investigate or authorize the next step. Repeated message for this ticket; review thread before replying.",
+    "duplicate_thread": true
+  },
+  {
+    "message_id": "m16",
+    "category": "sales_or_partnership",
+    "priority": "low",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "Thanks for contacting us. I’ve routed your message to the appropriate team for review.",
+    "send_status": "human_review_required",
+    "review_reason": "Business solicitation; route or close according to policy.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m17",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40144",
+    "ticket_match": {
+      "ticket": "SR-40144",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "reply_draft": "Our service export lists SR-40144 as scheduled for 2026-12-12 (14:00-17:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m18",
+    "category": "refund",
+    "priority": "normal",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "I’m checking this with our returns team. A team member will verify the return and refund status and follow up with you.",
+    "send_status": "human_review_required",
+    "review_reason": "Requires a human to investigate or authorize the next step.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m19",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40118",
+    "ticket_match": {
+      "ticket": "SR-40118",
+      "product": "Water purifier",
+      "status": "scheduled",
+      "visit_date": "2026-12-13",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "Our service export lists SR-40118 as scheduled for 2026-12-13 (10:00-13:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m20",
+    "category": "complaint",
+    "priority": "high",
+    "ticket_id": "SR-40093",
+    "ticket_match": {
+      "ticket": "SR-40093",
+      "product": "Front-load washer",
+      "status": "closed",
+      "visit_date": "2026-12-10",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "I’m sorry this has happened. I’ve flagged your case for a senior support team member to review and contact you.",
+    "send_status": "human_review_required",
+    "review_reason": "Requires a human to investigate or authorize the next step.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m21",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "I couldn’t match a complete ticket number in the service export. A team member will check your request and confirm the status.",
+    "send_status": "human_review_required",
+    "review_reason": "No exact ticket match; do not infer from a partial or missing ID.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m22",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40099",
+    "ticket_match": {
+      "ticket": "SR-40099",
+      "product": "Refrigerator",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "reply_draft": "Our service export lists SR-40099 as scheduled for 2026-12-12 (10:00-13:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale. Repeated message for this ticket; review thread before replying.",
+    "duplicate_thread": true
+  },
+  {
+    "message_id": "m23",
+    "category": "installation",
+    "priority": "normal",
+    "ticket_id": null,
+    "ticket_match": null,
+    "reply_draft": "Thanks for asking. A team member will confirm the installation booking process for your product and get back to you.",
+    "send_status": "human_review_required",
+    "review_reason": "Confirm the right team and response before sending.",
+    "duplicate_thread": false
+  },
+  {
+    "message_id": "m24",
+    "category": "service_status",
+    "priority": "normal",
+    "ticket_id": "SR-40133",
+    "ticket_match": {
+      "ticket": "SR-40133",
+      "product": "Microwave",
+      "status": "scheduled",
+      "visit_date": "2026-12-14",
+      "slot": "14:00-17:00"
+    },
+    "reply_draft": "Our service export lists SR-40133 as scheduled for 2026-12-14 (14:00-17:00). Please treat this as the latest recorded schedule; our team can confirm any changes.",
+    "send_status": "human_review_required",
+    "review_reason": "Verify live schedule before sending; export may be stale.",
+    "duplicate_thread": false
+  }
+]
